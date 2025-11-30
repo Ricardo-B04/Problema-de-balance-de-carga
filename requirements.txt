@@ -1,0 +1,13 @@
+# Dependencias para el proyecto de Balance de Carga
+# Instalar con: pip install -r requirements.txt
+
+# Librerías para optimización
+pulp>=2.7.0
+
+# Librerías para visualización
+matplotlib>=3.5.0
+
+# Librerías estándar (incluidas en Python)
+# csv - Lectura de archivos CSV
+# random - Generación de números aleatorios
+# copy - Copias profundas de objetos
